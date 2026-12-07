@@ -2,6 +2,9 @@
 
 ![Tripwire Home Page](assets/homePage.png)
 
+**Live demo:** [tripwire.streamlit.app](https://your-app-link.streamlit.app)
+> Hosted on Streamlit Community Cloud. If the app is asleep, click "Yes, get this app back up" and give it about 30 seconds to load.
+
 ## Problem Statement
 
 Cafés, universities, employers and support teams use chatbots to answer questions and help customers. These bots often depend on written instructions to stay within their role and protect private information.
